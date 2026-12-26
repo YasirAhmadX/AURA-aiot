@@ -237,22 +237,14 @@
 
   <script>
     // Firebase config
-    const firebaseConfig = {
-      apiKey: "AIzaSyBwhAl9D7crGS_0vS1qhh4INrMEvXp0Wlk",
-      authDomain: "tarp-aura.firebaseapp.com",
-      databaseURL: "https://tarp-aura-default-rtdb.asia-southeast1.firebasedatabase.app",
-      projectId: "tarp-aura",
-      storageBucket: "tarp-aura.firebasestorage.app",
-      messagingSenderId: "525320492710",
-      appId: "1:525320492710:web:0736e24d7f0bb120af8667",
-      measurementId: "G-PXNNLECPF2"
+    const firebaseConfig = { // redacted and rotated
     };
 
     firebase.initializeApp(firebaseConfig);
 
     // Predefined login credentials (can be replaced with your logic)
-    const allowedEmail = "abc@gmail.com";
-    const allowedPassword = "123456";
+    const allowedEmail = "//redacted and rotated";  
+    const allowedPassword = "//redacted and rotated";
 
     // Check if user is already logged in
     firebase.auth().onAuthStateChanged((user) => {
