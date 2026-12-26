@@ -21,8 +21,8 @@
 using namespace ace_button;
 
 // --- Wi-Fi credentials ---
-const char* ssid = "ysr_network";     // WiFi Name
-const char* password = "1234567890";  // WiFi Password
+const char* ssid = "<SSID NAME>";      // WiFi Name
+const char* password = "<SSID PSWD>";  // WiFi Password
 
 // --- Firebase credentials ---
 #define API_KEY "AIzaSyBwhAl9D7crGS_0vS1qhh4INrMEvXp0Wlk"
